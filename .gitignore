@@ -1,0 +1,21 @@
+# Dart and Flutter
+.dart_tool/
+.packages
+pubspec_overrides.yaml
+
+# Serverpod local files
+.serverpod/
+
+# Secrets
+**/config/passwords.yaml
+
+# IDE
+.vscode/mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Serverpod and IDE configuration
+drifly_backend/.config/
+drifly_backend/.vscode/tasks.json
